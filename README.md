@@ -4,4 +4,4 @@
 
 Data © OpenStreetMap contributors, available under the Open Database License (ODbL): https://www.openstreetmap.org/copyright
 
-版本 20261220：8489 座公園、13443 間便利商店，796 個區塊。
+版本 20261220：6023 座公園、13443 間便利商店，763 個區塊。
